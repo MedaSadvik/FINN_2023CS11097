@@ -1,7 +1,7 @@
 {
  "window": {
-  "start": "2026-11-16T17:35:38.003336+05:30",
-  "end": "2026-11-30T17:35:38.003336+05:30",
+  "start": "2026-11-17T08:25:14.959427+05:30",
+  "end": "2026-12-01T08:25:14.959427+05:30",
   "hours": 336
  },
  "routine_hidden": 22,
@@ -25,11 +25,68 @@
   "2026-11-23T07:43:12+05:30",
   "2026-11-30T16:30:09+05:30",
   "2026-11-17T15:54:23+05:30",
+  "2026-11-30T22:53:10+05:30",
   "2026-11-19T18:35:25+05:30",
-  "2026-11-17T18:47:04+05:30",
-  "2026-11-16T19:26:15+05:30"
+  "2026-11-17T18:47:04+05:30"
  ],
  "items": [
+  {
+   "id": "106874671",
+   "ticker": "HDFCBANK",
+   "company": "HDFC Bank",
+   "filed": "2026-11-30T20:39:12+05:30",
+   "employer_key": "hdfcbank",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_30112026203613_Stock_exchange_intimation_-_Srini_V.pdf",
+   "category": "management_change",
+   "label": "Management change",
+   "priority": 3,
+   "type": "mgmt_change",
+   "headline": "Change in Management",
+   "detail": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "person": {
+    "person": "Srinivasan Vaidyanathan",
+    "role": "Chief Financial Officer",
+    "event": "cessation",
+    "quote": "This is to inform you that Mr. Srinivasan Vaidyanathan, has superannuated from the services of the Bank with effect from the close of business hours on November 30, 2026 and accordingly has ceased to be the Chief Financial Officer, a Senior Management Person and a Key Managerial Person of the Bank.",
+    "history": []
+   }
+  },
+  {
+   "id": "106874516",
+   "ticker": "CGPOWER",
+   "company": "CG Power",
+   "filed": "2026-11-30T18:26:47+05:30",
+   "employer_key": "cgpower",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/CGPOWER_ROID_105395_KMP_Doc.zip",
+   "category": "management_change",
+   "label": "Management change",
+   "priority": 3,
+   "type": "mgmt_change",
+   "headline": "Resignation of Director/KMP/SMP",
+   "detail": "CG Power and Industrial Solutions Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "person": null
+  },
+  {
+   "id": "106874509",
+   "ticker": "CGPOWER",
+   "company": "CG Power",
+   "filed": "2026-11-30T18:24:56+05:30",
+   "employer_key": "cgpower",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/CGPOWER_30112026182437_SEDisclosureChangeinSMP30112026.pdf",
+   "category": "management_change",
+   "label": "Management change",
+   "priority": 3,
+   "type": "mgmt_change",
+   "headline": "Change in Management",
+   "detail": "CG Power and Industrial Solutions Limited has informed the Exchange about change in Management",
+   "person": {
+    "person": "Vrushali Gadkari",
+    "role": "Chief Human Resources Officer",
+    "event": "resignation",
+    "quote": "We wish to inform you that Mrs. Vrushali Gadkari, Chief Human Resources Officer of the Company has tendered her resignation from the services of the Company effective from the close of business hours on 30th November, 2026",
+    "history": []
+   }
+  },
   {
    "id": "106872055",
    "type": "results",
@@ -427,7 +484,7 @@
     [
      "2026-11-30",
      2736.5,
-     505914
+     506131
     ]
    ]
   },
@@ -658,7 +715,7 @@
     [
      "2026-11-30",
      815.0,
-     4733794
+     4733826
     ]
    ]
   },
@@ -889,7 +946,7 @@
     [
      "2026-11-30",
      13049.0,
-     206250
+     206611
     ]
    ]
   },
@@ -1120,7 +1177,7 @@
     [
      "2026-11-30",
      1610.9000244140625,
-     2436448
+     2436712
     ]
    ]
   },
@@ -1351,7 +1408,7 @@
     [
      "2026-11-30",
      400.79998779296875,
-     802926
+     803135
     ]
    ]
   },
@@ -1582,7 +1639,7 @@
     [
      "2026-11-30",
      4227.7001953125,
-     782088
+     782158
     ]
    ]
   },
@@ -1590,6 +1647,11 @@
    "company": "E2E Networks",
    "employer_key": "e2e",
    "rows": [
+    [
+     "2026-09-22",
+     604.9500122070312,
+     343795
+    ],
     [
      "2026-09-23",
      635.1500244140625,
@@ -1809,11 +1871,6 @@
      "2026-11-27",
      498.75,
      1690406
-    ],
-    [
-     "2026-11-30",
-     523.6500244140625,
-     2093807
     ]
    ]
   },
@@ -2044,7 +2101,7 @@
     [
      "2026-11-30",
      1184.4000244140625,
-     20633680
+     20646497
     ]
    ]
   },
@@ -2275,7 +2332,7 @@
     [
      "2026-11-30",
      2600.199951171875,
-     5330436
+     5330860
     ]
    ]
   },
@@ -2506,7 +2563,7 @@
     [
      "2026-11-30",
      193.55999755859375,
-     23125729
+     23133833
     ]
    ]
   },
@@ -2737,7 +2794,7 @@
     [
      "2026-11-30",
      1434.800048828125,
-     6485699
+     6487255
     ]
    ]
   },
@@ -2745,6 +2802,11 @@
    "company": "Persistent Systems",
    "employer_key": "persistent",
    "rows": [
+    [
+     "2026-09-22",
+     5366.0,
+     350423
+    ],
     [
      "2026-09-23",
      5240.0,
@@ -2964,11 +3026,6 @@
      "2026-11-27",
      6320.0,
      539979
-    ],
-    [
-     "2026-11-30",
-     6441.5,
-     778961
     ]
    ]
   },
@@ -3199,7 +3256,7 @@
     [
      "2026-11-30",
      3905.199951171875,
-     284094
+     284336
     ]
    ]
   },
@@ -3430,7 +3487,7 @@
     [
      "2026-11-30",
      1970.0,
-     4753257
+     4753520
     ]
    ]
   },
@@ -3661,7 +3718,7 @@
     [
      "2026-11-30",
      874.2999877929688,
-     42359406
+     42364201
     ]
    ]
   },
@@ -3892,7 +3949,7 @@
     [
      "2026-11-30",
      1383.4000244140625,
-     13382516
+     13388167
     ]
    ]
   },
@@ -4123,11 +4180,11 @@
     [
      "2026-11-30",
      4200.0,
-     1927707
+     1928378
     ]
    ]
   }
  },
- "filings_as_of": "2026-11-30T17:35:38.003336+05:30",
+ "filings_as_of": "2026-12-01T08:25:14.959427+05:30",
  "provider": "gemini"
 }
