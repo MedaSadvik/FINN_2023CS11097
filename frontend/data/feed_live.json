@@ -1,35 +1,71 @@
 {
  "window": {
-  "start": "2026-11-17T08:25:14.959427+05:30",
-  "end": "2026-12-01T08:25:14.959427+05:30",
+  "start": "2026-11-18T01:16:41.402678+05:30",
+  "end": "2026-12-02T01:16:41.402678+05:30",
   "hours": 336
  },
  "routine_hidden": 22,
  "routine_filed": [
   "2026-11-20T15:27:21+05:30",
   "2026-11-21T20:31:34+05:30",
+  "2026-12-01T11:59:22+05:30",
   "2026-11-27T10:11:24+05:30",
   "2026-11-27T07:54:58+05:30",
+  "2026-12-01T20:36:01+05:30",
   "2026-11-26T22:17:06+05:30",
   "2026-11-25T15:00:58+05:30",
   "2026-11-18T22:10:55+05:30",
   "2026-11-18T22:06:40+05:30",
-  "2026-11-17T14:58:50+05:30",
-  "2026-11-17T11:00:09+05:30",
   "2026-11-26T17:41:31+05:30",
   "2026-11-25T15:49:12+05:30",
   "2026-11-18T18:47:17+05:30",
   "2026-11-18T16:50:45+05:30",
-  "2026-11-17T16:54:07+05:30",
+  "2026-12-01T18:01:36+05:30",
+  "2026-12-01T17:43:41+05:30",
+  "2026-12-01T13:35:40+05:30",
   "2026-11-27T14:48:23+05:30",
   "2026-11-23T07:43:12+05:30",
   "2026-11-30T16:30:09+05:30",
-  "2026-11-17T15:54:23+05:30",
   "2026-11-30T22:53:10+05:30",
-  "2026-11-19T18:35:25+05:30",
-  "2026-11-17T18:47:04+05:30"
+  "2026-11-19T18:35:25+05:30"
  ],
  "items": [
+  {
+   "id": "106875535",
+   "ticker": "SUNPHARMA",
+   "company": "Sun Pharma",
+   "filed": "2026-12-01T15:59:26+05:30",
+   "employer_key": "sunpharma",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA_ROID_105447_KMP_Doc.zip",
+   "category": "management_change",
+   "label": "Management change",
+   "priority": 3,
+   "type": "mgmt_change",
+   "headline": "Resignation of Director/KMP/SMP",
+   "detail": "Sun Pharmaceutical Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "person": null
+  },
+  {
+   "id": "106875511",
+   "ticker": "SUNPHARMA",
+   "company": "Sun Pharma",
+   "filed": "2026-12-01T15:46:45+05:30",
+   "employer_key": "sunpharma",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf",
+   "category": "management_change",
+   "label": "Management change",
+   "priority": 3,
+   "type": "mgmt_change",
+   "headline": "Change in Management",
+   "detail": "Resignation of Senior Management Personnel",
+   "person": {
+    "person": "S. Damodharan",
+    "role": "CEO – API Business & Head – R&D Gx",
+    "event": "cessation",
+    "quote": "This is to inform you that Mr. S. Damodharan, CEO – API Business & Head – R&D Gx, a Senior Management Personnel of the Company, ceased to be in the services of the Company at the close of business hours on 30 November 2026, being his last working day.",
+    "history": []
+   }
+  },
   {
    "id": "106874671",
    "ticker": "HDFCBANK",
@@ -176,42 +212,6 @@
    "type": "event",
    "headline": "General Updates",
    "detail": "Update on disclosure under Regulation 30 of Securities and Exchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015 (the ListingRegulations ) - acquisition of further shares in SYRMA KAGA ELECTRONICS PRIVATELIMITED ( Syrma Kaga/Subsidiary…"
-  },
-  {
-   "id": "106864188",
-   "ticker": "CGPOWER",
-   "company": "CG Power",
-   "filed": "2026-11-17T21:45:42+05:30",
-   "employer_key": "cgpower",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/CGPOWER_ROID_104989_KMP_Doc.zip",
-   "category": "management_change",
-   "label": "Management change",
-   "priority": 3,
-   "type": "mgmt_change",
-   "headline": "Resignation of Director/KMP/SMP",
-   "detail": "CG Power and Industrial Solutions Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-   "person": null
-  },
-  {
-   "id": "106864183",
-   "ticker": "CGPOWER",
-   "company": "CG Power",
-   "filed": "2026-11-17T21:43:38+05:30",
-   "employer_key": "cgpower",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/CGPOWER_17112026214310_SEDisclosureResignationofSMP17112026signed.pdf",
-   "category": "management_change",
-   "label": "Management change",
-   "priority": 3,
-   "type": "mgmt_change",
-   "headline": "Change in Management",
-   "detail": "CG Power and Industrial Solutions Limited has informed the Exchange about change in Management",
-   "person": {
-    "person": "Rajat Shah",
-    "role": "Vice President- Services",
-    "event": "resignation",
-    "quote": "We wish to inform you that Mr. Rajat Shah, Vice President- Services of the Company has tendered his resignation from the services of the Company effective from the close of business hours on 17th November, 2026",
-    "history": []
-   }
   },
   {
    "id": "106872846",
@@ -1648,11 +1648,6 @@
    "employer_key": "e2e",
    "rows": [
     [
-     "2026-09-22",
-     604.9500122070312,
-     343795
-    ],
-    [
      "2026-09-23",
      635.1500244140625,
      1183557
@@ -1871,6 +1866,11 @@
      "2026-11-27",
      498.75,
      1690406
+    ],
+    [
+     "2026-11-30",
+     523.6500244140625,
+     2093852
     ]
    ]
   },
@@ -2803,11 +2803,6 @@
    "employer_key": "persistent",
    "rows": [
     [
-     "2026-09-22",
-     5366.0,
-     350423
-    ],
-    [
      "2026-09-23",
      5240.0,
      388889
@@ -3026,6 +3021,11 @@
      "2026-11-27",
      6320.0,
      539979
+    ],
+    [
+     "2026-11-30",
+     6441.5,
+     778963
     ]
    ]
   },
@@ -4185,6 +4185,6 @@
    ]
   }
  },
- "filings_as_of": "2026-12-01T08:25:14.959427+05:30",
+ "filings_as_of": "2026-12-02T01:16:41.402678+05:30",
  "provider": "gemini"
 }
