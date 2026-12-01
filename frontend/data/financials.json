@@ -293,7 +293,7 @@
     "roce_pct": 27.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "DIXON": {
   "basis": "consolidated",
@@ -589,14 +589,266 @@
     "roce_pct": 29.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "E2E": {
   "basis": "consolidated",
   "years": [
+   "FY19",
+   "FY20",
+   "FY21",
+   "FY22",
+   "FY23",
+   "FY24",
+   "FY25",
    "FY26"
   ],
   "rows": {
+   "FY19": {
+    "revenue": 34.0,
+    "ebitda": 11.0,
+    "opm_pct": 32.0,
+    "other_income": 0.0,
+    "interest": 0.0,
+    "depreciation": 9.0,
+    "pbt": 2.0,
+    "tax_pct": 29.0,
+    "pat": 2.0,
+    "eps": 0.12,
+    "payout_pct": 0.0,
+    "equity_capital": 14.0,
+    "reserves": 19.0,
+    "borrowings": 0.0,
+    "other_liabilities": 4.0,
+    "total_liabilities": 38.0,
+    "fixed_assets": 11.0,
+    "cwip": 0.0,
+    "investments": 18.0,
+    "other_assets": 9.0,
+    "total_assets": 38.0,
+    "cfo": 10.0,
+    "cfi": -24.0,
+    "cff": 15.0,
+    "net_cash": 1.0,
+    "fcf": -0.0,
+    "cfo_to_ebitda_pct": 115.0,
+    "debtor_days": 9.0,
+    "inventory_days": 0.0,
+    "payable_days": null,
+    "ccc_days": 9.0,
+    "wc_days": 6.0,
+    "roce_pct": 9.0
+   },
+   "FY20": {
+    "revenue": 25.0,
+    "ebitda": -1.0,
+    "opm_pct": -4.8,
+    "other_income": 2.0,
+    "interest": 0.0,
+    "depreciation": 10.0,
+    "pbt": -9.0,
+    "tax_pct": 0.0,
+    "pat": -9.0,
+    "eps": -0.65,
+    "payout_pct": 0.0,
+    "equity_capital": 14.0,
+    "reserves": 10.0,
+    "borrowings": 0.0,
+    "other_liabilities": 4.0,
+    "total_liabilities": 28.0,
+    "fixed_assets": 10.0,
+    "cwip": 0.0,
+    "investments": 0.0,
+    "other_assets": 19.0,
+    "total_assets": 28.0,
+    "cfo": -2.0,
+    "cfi": 11.0,
+    "cff": 0.0,
+    "net_cash": 9.0,
+    "fcf": -11.0,
+    "cfo_to_ebitda_pct": 105.0,
+    "debtor_days": 10.0,
+    "inventory_days": 0.0,
+    "payable_days": null,
+    "ccc_days": 10.0,
+    "wc_days": 30.0,
+    "roce_pct": -37.0
+   },
+   "FY21": {
+    "revenue": 35.0,
+    "ebitda": 10.0,
+    "opm_pct": 29.0,
+    "other_income": 1.0,
+    "interest": 0.0,
+    "depreciation": 12.0,
+    "pbt": -1.0,
+    "tax_pct": 0.0,
+    "pat": -1.0,
+    "eps": -0.09,
+    "payout_pct": 0.0,
+    "equity_capital": 14.0,
+    "reserves": 13.0,
+    "borrowings": 4.0,
+    "other_liabilities": 5.0,
+    "total_liabilities": 37.0,
+    "fixed_assets": 26.0,
+    "cwip": 0.0,
+    "investments": 0.0,
+    "other_assets": 10.0,
+    "total_assets": 37.0,
+    "cfo": 13.0,
+    "cfi": -19.0,
+    "cff": 2.0,
+    "net_cash": -4.0,
+    "fcf": -11.0,
+    "cfo_to_ebitda_pct": 115.0,
+    "debtor_days": 4.0,
+    "inventory_days": 0.0,
+    "payable_days": null,
+    "ccc_days": 4.0,
+    "wc_days": -54.0,
+    "roce_pct": -5.0
+   },
+   "FY22": {
+    "revenue": 52.0,
+    "ebitda": 23.0,
+    "opm_pct": 44.0,
+    "other_income": 0.0,
+    "interest": 0.0,
+    "depreciation": 18.0,
+    "pbt": 5.0,
+    "tax_pct": -22.0,
+    "pat": 6.0,
+    "eps": 0.45,
+    "payout_pct": 0.0,
+    "equity_capital": 14.0,
+    "reserves": 24.0,
+    "borrowings": 2.0,
+    "other_liabilities": 7.0,
+    "total_liabilities": 48.0,
+    "fixed_assets": 37.0,
+    "cwip": 0.0,
+    "investments": 0.0,
+    "other_assets": 11.0,
+    "total_assets": 48.0,
+    "cfo": 26.0,
+    "cfi": -19.0,
+    "cff": -2.0,
+    "net_cash": 5.0,
+    "fcf": 5.0,
+    "cfo_to_ebitda_pct": 113.0,
+    "debtor_days": 1.0,
+    "inventory_days": 0.0,
+    "payable_days": null,
+    "ccc_days": 1.0,
+    "wc_days": -31.0,
+    "roce_pct": 15.0
+   },
+   "FY23": {
+    "revenue": 66.0,
+    "ebitda": 33.0,
+    "opm_pct": 50.0,
+    "other_income": 1.0,
+    "interest": 0.0,
+    "depreciation": 20.0,
+    "pbt": 13.0,
+    "tax_pct": 25.0,
+    "pat": 10.0,
+    "eps": 0.68,
+    "payout_pct": 0.0,
+    "equity_capital": 14.0,
+    "reserves": 35.0,
+    "borrowings": 6.0,
+    "other_liabilities": 13.0,
+    "total_liabilities": 68.0,
+    "fixed_assets": 42.0,
+    "cwip": 0.0,
+    "investments": 0.0,
+    "other_assets": 26.0,
+    "total_assets": 68.0,
+    "cfo": 36.0,
+    "cfi": -21.0,
+    "cff": -2.0,
+    "net_cash": 12.0,
+    "fcf": 17.0,
+    "cfo_to_ebitda_pct": 113.0,
+    "debtor_days": 3.0,
+    "inventory_days": 0.0,
+    "payable_days": null,
+    "ccc_days": 3.0,
+    "wc_days": -54.0,
+    "roce_pct": 29.0
+   },
+   "FY24": {
+    "revenue": 94.0,
+    "ebitda": 48.0,
+    "opm_pct": 51.0,
+    "other_income": 2.0,
+    "interest": 4.0,
+    "depreciation": 16.0,
+    "pbt": 30.0,
+    "tax_pct": 28.0,
+    "pat": 22.0,
+    "eps": 1.51,
+    "payout_pct": 0.0,
+    "equity_capital": 14.0,
+    "reserves": 56.0,
+    "borrowings": 144.0,
+    "other_liabilities": 40.0,
+    "total_liabilities": 255.0,
+    "fixed_assets": 210.0,
+    "cwip": 0.0,
+    "investments": 0.0,
+    "other_assets": 45.0,
+    "total_assets": 255.0,
+    "cfo": 43.0,
+    "cfi": -144.0,
+    "cff": 92.0,
+    "net_cash": -9.0,
+    "fcf": -103.0,
+    "cfo_to_ebitda_pct": 94.0,
+    "debtor_days": 10.0,
+    "inventory_days": 0.0,
+    "payable_days": null,
+    "ccc_days": 10.0,
+    "wc_days": -107.0,
+    "roce_pct": 25.0
+   },
+   "FY25": {
+    "revenue": 164.0,
+    "ebitda": 97.0,
+    "opm_pct": 59.0,
+    "other_income": 39.0,
+    "interest": 13.0,
+    "depreciation": 60.0,
+    "pbt": 63.0,
+    "tax_pct": 24.0,
+    "pat": 47.0,
+    "eps": 2.38,
+    "payout_pct": 0.0,
+    "equity_capital": 20.0,
+    "reserves": 1573.0,
+    "borrowings": 73.0,
+    "other_liabilities": 915.0,
+    "total_liabilities": 2581.0,
+    "fixed_assets": 389.0,
+    "cwip": 636.0,
+    "investments": 0.0,
+    "other_assets": 1555.0,
+    "total_assets": 2581.0,
+    "cfo": 88.0,
+    "cfi": -983.0,
+    "cff": 1350.0,
+    "net_cash": 456.0,
+    "fcf": -37.0,
+    "cfo_to_ebitda_pct": 94.0,
+    "debtor_days": 22.0,
+    "inventory_days": 0.0,
+    "payable_days": null,
+    "ccc_days": 22.0,
+    "wc_days": -1607.0,
+    "roce_pct": 8.0
+   },
    "FY26": {
     "revenue": 246.0,
     "ebitda": 126.0,
@@ -633,7 +885,7 @@
     "roce_pct": null
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "HCLTECH": {
   "basis": "consolidated",
@@ -929,7 +1181,7 @@
     "roce_pct": 30.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "HDFCBANK": {
   "basis": "consolidated",
@@ -1177,7 +1429,7 @@
     "fcf": 110144.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "INFY": {
   "basis": "consolidated",
@@ -1473,7 +1725,7 @@
     "roce_pct": 40.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "KAYNES": {
   "basis": "consolidated",
@@ -1498,7 +1750,7 @@
     "pbt": 14.0,
     "tax_pct": 28.0,
     "pat": 10.0,
-    "eps": 2.38,
+    "eps": 1.98,
     "payout_pct": 0.0,
     "equity_capital": 7.0,
     "reserves": 86.0,
@@ -1533,7 +1785,7 @@
     "pbt": 11.0,
     "tax_pct": 17.0,
     "pat": 9.0,
-    "eps": 2.32,
+    "eps": 1.93,
     "payout_pct": 0.0,
     "equity_capital": 7.0,
     "reserves": 96.0,
@@ -1568,7 +1820,7 @@
     "pbt": 11.0,
     "tax_pct": 10.0,
     "pat": 10.0,
-    "eps": 2.3,
+    "eps": 1.91,
     "payout_pct": 0.0,
     "equity_capital": 7.0,
     "reserves": 132.0,
@@ -1603,7 +1855,7 @@
     "pbt": 59.0,
     "tax_pct": 29.0,
     "pat": 42.0,
-    "eps": 9.03,
+    "eps": 8.49,
     "payout_pct": 0.0,
     "equity_capital": 46.0,
     "reserves": 156.0,
@@ -1769,7 +2021,7 @@
     "roce_pct": 13.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "LT": {
   "basis": "consolidated",
@@ -2065,10 +2317,10 @@
     "roce_pct": 15.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "NETWEB": {
-  "basis": "standalone",
+  "basis": "consolidated",
   "years": [
    "FY19",
    "FY20",
@@ -2090,7 +2342,7 @@
     "pbt": 4.0,
     "tax_pct": 31.0,
     "pat": 3.0,
-    "eps": 0.53,
+    "eps": 0.52,
     "payout_pct": 0.0,
     "equity_capital": 6.0,
     "reserves": 5.0,
@@ -2125,7 +2377,7 @@
     "pbt": 5.0,
     "tax_pct": 27.0,
     "pat": 4.0,
-    "eps": 0.77,
+    "eps": 0.75,
     "payout_pct": 0.0,
     "equity_capital": 6.0,
     "reserves": 8.0,
@@ -2160,7 +2412,7 @@
     "pbt": 11.0,
     "tax_pct": 26.0,
     "pat": 8.0,
-    "eps": 1.62,
+    "eps": 1.58,
     "payout_pct": 0.0,
     "equity_capital": 6.0,
     "reserves": 16.0,
@@ -2195,7 +2447,7 @@
     "pbt": 30.0,
     "tax_pct": 26.0,
     "pat": 22.0,
-    "eps": 4.41,
+    "eps": 4.32,
     "payout_pct": 0.0,
     "equity_capital": 6.0,
     "reserves": 39.0,
@@ -2230,7 +2482,7 @@
     "pbt": 63.0,
     "tax_pct": 25.0,
     "pat": 47.0,
-    "eps": 9.22,
+    "eps": 9.04,
     "payout_pct": 5.0,
     "equity_capital": 10.0,
     "reserves": 83.0,
@@ -2361,7 +2613,7 @@
     "roce_pct": 37.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "PERSISTENT": {
   "basis": "consolidated",
@@ -2657,7 +2909,7 @@
     "roce_pct": 34.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "RELIANCE": {
   "basis": "consolidated",
@@ -2953,7 +3205,7 @@
     "roce_pct": 10.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "SUNPHARMA": {
   "basis": "consolidated",
@@ -3249,11 +3501,12 @@
     "roce_pct": 21.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "SYRMA": {
   "basis": "consolidated",
   "years": [
+   "FY19",
    "FY20",
    "FY21",
    "FY22",
@@ -3263,6 +3516,41 @@
    "FY26"
   ],
   "rows": {
+   "FY19": {
+    "revenue": 354.0,
+    "ebitda": 42.0,
+    "opm_pct": 12.0,
+    "other_income": 3.0,
+    "interest": 8.0,
+    "depreciation": 10.0,
+    "pbt": 27.0,
+    "tax_pct": 23.0,
+    "pat": 21.0,
+    "eps": 1.48,
+    "payout_pct": 0.0,
+    "equity_capital": 0.7,
+    "reserves": 56.0,
+    "borrowings": 101.0,
+    "other_liabilities": 128.0,
+    "total_liabilities": 286.0,
+    "fixed_assets": 86.0,
+    "cwip": 0.0,
+    "investments": 0.0,
+    "other_assets": 200.0,
+    "total_assets": 286.0,
+    "cfo": 10.0,
+    "cfi": -22.0,
+    "cff": 13.0,
+    "net_cash": 2.0,
+    "fcf": -12.0,
+    "cfo_to_ebitda_pct": 43.0,
+    "debtor_days": 102.0,
+    "inventory_days": 106.0,
+    "payable_days": 152.0,
+    "ccc_days": 57.0,
+    "wc_days": 1.0,
+    "roce_pct": null
+   },
    "FY20": {
     "revenue": 862.0,
     "ebitda": 135.0,
@@ -3273,7 +3561,7 @@
     "pbt": 113.0,
     "tax_pct": 19.0,
     "pat": 92.0,
-    "eps": 12.7,
+    "eps": 6.47,
     "payout_pct": 0.0,
     "equity_capital": 5.0,
     "reserves": 418.0,
@@ -3308,7 +3596,7 @@
     "pbt": 87.0,
     "tax_pct": 24.0,
     "pat": 69.0,
-    "eps": 9.08,
+    "eps": 4.85,
     "payout_pct": 0.0,
     "equity_capital": 5.0,
     "reserves": 595.0,
@@ -3343,7 +3631,7 @@
     "pbt": 111.0,
     "tax_pct": 31.0,
     "pat": 79.0,
-    "eps": 5.59,
+    "eps": 5.44,
     "payout_pct": 0.0,
     "equity_capital": 138.0,
     "reserves": 434.0,
@@ -3509,7 +3797,7 @@
     "roce_pct": 17.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "TATAELXSI": {
   "basis": "standalone",
@@ -3805,7 +4093,7 @@
     "roce_pct": 30.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "TCS": {
   "basis": "consolidated",
@@ -4101,7 +4389,7 @@
     "roce_pct": 63.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "TEJASNET": {
   "basis": "consolidated",
@@ -4397,7 +4685,7 @@
     "roce_pct": -15.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  },
  "WIPRO": {
   "basis": "consolidated",
@@ -4693,6 +4981,6 @@
     "roce_pct": 18.0
    }
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-01"
  }
 }
